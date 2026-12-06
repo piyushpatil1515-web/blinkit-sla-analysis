@@ -48,11 +48,11 @@ The director owns the compliance KPI. The other responsibilities below are propo
 | Cut by | City, dark-store cluster, hour band and product category. Assess the target for each cluster paired with each hour band. Track the trend by day. |
 | Target | At least 80% in every cluster–band combination. |
 | Deadline | End of the next quarter. |
-| Starting point | Pending Part B, Task 3(a). Enter the overall percentage for the four-week dataset, rounded to two decimals. |
+| Starting point | 79.01% of delivered orders arrived in 10 minutes or less during the four-week period. |
 | Owner | Regional operations director |
 | Source | `orders` table in `blinkit_sla.db`. Use `dark_stores` for city and cluster, and `hour_bands` for the time band. |
 
-**Boundary note.** An order delivered at exactly 10 minutes meets the promise. Changing the rule to `< 10` would remove that order from the on-time count while keeping it in the delivered count. After Part B, record both overall figures here: **10 minutes or less** ___% and **strictly under 10 minutes** ___%.
+**Boundary note.** An order delivered at exactly 10 minutes meets the promise. Changing the rule to `< 10` would remove that order from the on-time count while keeping it in the delivered count. After Part B, record both overall figures here: **10 minutes or less** 79.01% and **strictly under 10 minutes** 57.75%.
 
 ## 5. Decision log
 
