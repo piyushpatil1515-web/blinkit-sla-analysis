@@ -32,9 +32,9 @@ The regional operations director should decide where to test additional rider co
 
 ## Next steps
 
-- **Rider-fleet lead, 8 December 2026** — Identify shifts for the Whitefield lunch pilot.
-- **Andheri store manager, 9 December 2026** — Define the evening staffing trial and how to compare it with the baseline.
-- **City operations lead, 11 December 2026** — Bring the Koramangala promotion decision to the director.
+- **Rider-fleet lead, 8 December 2026** — Propose the Whitefield lunch shifts for the pilot and comparable lunch shifts for the baseline. Record delivered-order counts and on-time percentages for both.
+- **Andheri store manager, 9 December 2026** — Define the staffing trial and how to measure its results.
+- **City operations lead, 11 December 2026** — Prepare a hold-or-expand recommendation for Koramangala evening promotions using recent evening compliance, order volume and available staffing.
 
 ## Limitations
 
